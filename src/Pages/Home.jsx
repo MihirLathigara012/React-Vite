@@ -58,7 +58,7 @@ const Home = () => {
 
               <div className="w-full text-center mb-14">
                 <h2 className="text-3xl md:text-4xl font-bold font-display text-[#6B4226] mb-4">
-                  Our Products
+                  Glimpse of Our Products
                 </h2>
                 <p className="text-[#8B735F] text-base md:text-lg font-sans">
                   Discover our carefully curated collection of home essentials

@@ -13,8 +13,8 @@ const Navbar = () => {
                     </Link>
                     <nav className="md:ml-auto flex flex-wrap items-center text-base justify-center font-display text-[#FBF7F1]">
                         <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/'>Home</Link>
-                        <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/'>Shop</Link>
-                        <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/'>Collections</Link>
+                        <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/Shop'>Shop</Link>
+                        <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/Collections'>Collections</Link>
                         <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/About'>About Us</Link>
                         <Link className="mr-5 hover:text-[#E8D7C5] hover:opacity-90" to='/Contact'>Contact</Link>
                     </nav>
