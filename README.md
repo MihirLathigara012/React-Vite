@@ -2,7 +2,7 @@
 
 1. Install React Router
 
-npm i react-router
+- npm i react-router
 
 2. Set-Up main.jsx
 
