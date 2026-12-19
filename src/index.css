@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+  --font-display: "Chewy", system-ui;
+  --font-display:  "Almendra", serif;
+}
+
